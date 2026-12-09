@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eaf1ec">
-  <meta name="description" content="把通用转仓流程和 BBAE 等单家券商的操作放在一起检查。">
+  <meta name="description" content="把实物转仓完整拆成资产清单、接收确认、表单、状态查询和到账对账。">
   <title>港美股转仓：能转什么、从哪发起、如何对账 · INVEST</title>
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="./reading.css">
@@ -27,36 +27,82 @@
       <article class="guide">
         <header class="guide-header">
           <h1>港美股转仓：能转什么、从哪发起、如何对账</h1>
-          <p>把通用转仓流程和 BBAE 等单家券商的操作放在一起检查。</p>
+          <p>把实物转仓完整拆成资产清单、接收确认、表单、状态查询和到账对账。</p>
         </header>
-        <nav class="jump-links" aria-label="本篇目录">
-          <a href="#section-1">合并后的要点</a>
-          <a href="#section-2">各站补充</a>
-          <a href="#section-3">需要复核</a>
+        <nav class="jump-links guide-toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">本篇目录</h2>
+          <a href="#section-1">先明确你要移动什么</a>
+          <a href="#section-2">让转入券商先确认接受方式</a>
+          <a href="#section-3">查清账户资料和完整转出条件</a>
+          <a href="#section-4">填表后按状态处理</a>
+          <a href="#section-5">比较实物转仓和卖出重买的成本</a>
+          <a href="#section-6">把异常分成四类逐项解决</a>
+          <a href="#section-7">用一个带残余项目的清单演练</a>
+          <a href="#section-8">成本资料缺失时，保留可追溯的成交信息</a>
+          <a href="#section-9">向券商发起查询时，可按这几格整理</a>
           <a href="#references">来源与核对</a>
         </nav>
         <section id="section-1" aria-labelledby="heading-1">
-          <h2 id="heading-1">合并后的要点</h2>
-          <ol>
-            <li>从旧券商对账单列出证券代码、市场、数量和账户类型。请接收方核对能否接收哪些资产，留意零碎股、融资余额和未交收交易。</li>
-            <li>确认发起方、转移方式、表单及收费。符合条件的美国券商转移可通过 ACATS 办理，通常从接收方发起。</li>
-            <li>到账后逐项对证券数量、余额和成本资料。若在考虑卖出再买，把价差、交易费、等款时间及可能的税务影响纳入比较。</li>
-          </ol>
+          <h2 id="heading-1">先明确你要移动什么</h2>
+          <p>把旧券商最近的对账单拿出来，列出所有要转出的项目。证券按代码、市场、数量和标识记录，现金按币种记录。另建一小栏写零碎股、未交收交易、挂单、期权、融资借款和即将发放的股息。资产多时，先问自己是要把部分证券移过去，还是要关闭原账户并迁移整个账户。</p>
+          <p>例如旧账户有一笔 10.4 股的持仓以及正在处理的一笔股息。接收方或许能收整股，零碎部分和股息仍要明确由谁处理。给每一项标注当前状态「接收已确认」「须处理后再转」「待券商回复」。一份账户可以同时包含三个状态，后续可以看清哪些工作已完成。</p>
         </section>
         <section id="section-2" aria-labelledby="heading-2">
-          <h2 id="heading-2">各站补充</h2>
-          <p>投资导航梳理跨多家券商的方式和常见术语。Wise Invest 的 BBAE 文章提供单个平台的操作上下文，可以拿来对照通用流程中的接收方和申请入口。</p>
+          <h2 id="heading-2">让转入券商先确认接受方式</h2>
+          <p>把表单从哪家发起、接收方能否查到转出方和具体资产，放在开始之前问。美国券商之间符合条件的转移常见 ACATS。SEC 投资者资料说明，这种转户一般从新券商发起。其他市场或接收组合可能使用不同指令或人工转移，确认双方对同一方式和证券的支持。</p>
+          <p>你会在实操资料里看到 ACATS、FOP、SI 等说法。把它们当成需要和接收方确认的指令类型。ACATS 是符合条件的美国账户转移系统。FOP 这个术语强调证券交付本身没有同步对价结算，具体系统和手续费仍须问券商。港股或其他市场看到 SI 时，让双方说明你需要填的是哪类结算指示、双方用的参与方资料和提交流程。</p>
         </section>
         <section id="section-3" aria-labelledby="heading-3">
-          <h2 id="heading-3">需要复核</h2>
-          <p>各市场、账户类型和个别证券支持的方案不同。用持仓清单向双方问清部分转仓、整户转移和剩余资产的处理规则。</p>
+          <h2 id="heading-3">查清账户资料和完整转出条件</h2>
+          <p>向旧券商确认账号、注册姓名、账户类别，以及出仓是否需要留一定现金覆盖费用。向新券商确认收到的证券能否交易或只能持有，账户所有人与注册类型是否需要一致。证件和对账单通过券商要求的渠道提交，保存交易资料时适当保护账户详细号码。</p>
+          <p>完整转移可能涉及账户关闭、剩余现金与后续补记。部分转移通常只涉及请求内的项目，旧账户可能继续有持仓、现金或维护责任。用一个问题让双方给出明确答复，「这次如果只转列出的证券，剩余现金、零碎股和后续股息分别会留在哪里？」避免在到账前自行把旧账户关闭。</p>
+        </section>
+        <section id="section-4" aria-labelledby="heading-4">
+          <h2 id="heading-4">填表后按状态处理</h2>
+          <ol>
+            <li>待提交时，对照旧账单写好所有资产和账户数据，确认申请类型与转入实体。若涉及市场代码或参与方编号，查双方给出的正式说明。</li>
+            <li>审核或待旧券商确认时，保留申请编号和提交日期，检查是否收到了账户名称、签名或材料不一致的补件请求。</li>
+            <li>转移进行中，提前确认期间能否操作该持仓、期权临近到期如何处理、以及具体转移状态从哪查看。</li>
+            <li>新券商显示到账后，把证券和现金逐项打勾，再核对成本及交易日期资料。若后续股息在旧账户入账，按双方规则查是否还会有后续划转。</li>
+          </ol>
+        </section>
+        <section id="section-5" aria-labelledby="heading-5">
+          <h2 id="heading-5">比较实物转仓和卖出重买的成本</h2>
+          <p>假设有一项持仓市值 4,000 美元。实物转仓的明确费用为 40 美元。另一做法是先卖再买，表面的两次佣金可能只合计 8 美元。但卖出后到重新买回之前的价格变化、资金划转费用、换汇、税务影响及时间都可能改写比较结果。留一行场景表分开计算，金额与原始成本资料在做决定之前就保存好。</p>
+          <p>实物转仓通常把两边相同的证券数量对起来。新平台的成本字段可能后补或与旧平台展示口径不同。旧券商卖出再买则产生两笔独立交易记录。涉及税务影响时，向适用的税务专业人士确认，并提供原始成交及对账文件。</p>
+        </section>
+        <section id="section-6" aria-labelledby="heading-6">
+          <h2 id="heading-6">把异常分成四类逐项解决</h2>
+          <p>第一类是账户信息不同，查看姓名、账号或账户种类。第二类是资产不支持，问能否保留旧仓或改转其他资产。第三类是持仓还在交收、存在挂单或融资状态，问解除条件。第四类是证券已到而成本、余额或股息还未对上，按条目向双方查转移凭证。</p>
+          <p>投资导航写多市场和多券商路径，适合查术语与不同方向。Wise Invest 的 BBAE 案例适合认识单家券商的入金与转仓页面。Mason 的券商专题适合补做开户选项评估。用两家券商当前的回复把你自己的流程收口，原站教程就能从背景阅读变成可核对的操作资料。</p>
+        </section>
+        <section id="section-7" aria-labelledby="heading-7">
+          <h2 id="heading-7">用一个带残余项目的清单演练</h2>
+          <p>假设你有三类项目。甲是 20 股普通股票，接收方确认接受。乙是 0.6 股零碎股，双方说需要单独处理。丙是本月将除息的一只股票。为甲记录预期转仓方式和数量，为乙记录确定的处理办法，为丙把股权登记、预计派息和收取券商分开跟踪。整张清单上还留一栏费用预留。</p>
+          <p>提交后给每项标记申请日、新券商显示入账日和最后对账日。甲显示新券商 20 股就勾数量，乙直到得到最终处置记录再勾，丙收到股息才把资金位置记实。现实账户还可能遇到拆股、分拆和其他公司行动，向两家问清处理期内如何分配。这个例子说明证券搬完和账户现金处理完会有不同的完成时点。</p>
+        </section>
+        <section id="section-8" aria-labelledby="heading-8">
+          <h2 id="heading-8">成本资料缺失时，保留可追溯的成交信息</h2>
+          <p>成本记录尽量保留逐笔日期、数量、原始成交价、换汇或佣金与公司行动情况。有多次买入或部分卖出时，同一个代码下面可能有多批成本。新平台显示的均价适合当作一个账户字段来看。要验证事实，可以从转出前月结单、交易确认和接收方成本报告对齐到同一批数量。</p>
+          <p>例如旧账单写了两笔，每笔 10 股，新账户只有合计数量但未显示批次成本。先问新券商成本资料是否还会补传、能否提交原券商凭证以及需要何种格式。待收数据和手工维护的记录应明确区分。这样之后卖出证券、导出税务资料时还能找到事实来源。</p>
+        </section>
+        <section id="section-9" aria-labelledby="heading-9">
+          <h2 id="heading-9">向券商发起查询时，可按这几格整理</h2>
+          <ol>
+            <li>写明请求是部分转移还是整户转移，资产所在市场，以及加密保存的最新对账单日期。</li>
+            <li>询问接收实体、接受的转移方式、表单或参与方资料和费用。把回复的日期记下来。</li>
+            <li>说明是否有碎股、未交收交易、近期股息、保证金借款或特殊资产。索取每类项目的处置方式。</li>
+            <li>保存两边的申请编号与回复，把到账、费用和成本资料分别设为对账项。</li>
+          </ol>
         </section>
         <section class="reference-box" id="references" aria-labelledby="references-title">
           <h2 id="references-title">来源与核对</h2>
           <ul>
             <li><a href="https://invest-nav.com/tutorials/us-brokers/text/us-hk-broker-stock-transfer-acats-guide/" target="_blank" rel="noopener noreferrer">投资导航 · 港美股证券转仓攻略 <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://www.wise-invest.org/articles/cross-border/bbae-account" target="_blank" rel="noopener noreferrer">Wise Invest · BBAE 开户与转仓 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://0xmason.com/resources/brokers" target="_blank" rel="noopener noreferrer">Mason · 港美股券商实测 <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-79" target="_blank" rel="noopener noreferrer">官方核对 · SEC 投资者账户转移公告 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.sec.gov/about/reports-publications/investorpubsacctxferhtm" target="_blank" rel="noopener noreferrer">官方核对 · SEC 避免转户延误的要点 <span aria-hidden="true">↗</span></a></li>
           </ul>
         </section>
       </article>

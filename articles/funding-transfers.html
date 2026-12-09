@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eaf1ec">
-  <meta name="description" content="汇总几家写到的资金路径，用同一套字段核对银行、平台和券商。">
+  <meta name="description" content="用券商入金场景拆解收款指示、同名转账、汇率与中转费用，以及失败后怎样排查。">
   <title>跨境入金与出金：从发起汇款画到最终到账 · INVEST</title>
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="./reading.css">
@@ -27,29 +27,63 @@
       <article class="guide">
         <header class="guide-header">
           <h1>跨境入金与出金：从发起汇款画到最终到账</h1>
-          <p>汇总几家写到的资金路径，用同一套字段核对银行、平台和券商。</p>
+          <p>用券商入金场景拆解收款指示、同名转账、汇率与中转费用，以及失败后怎样排查。</p>
         </header>
-        <nav class="jump-links" aria-label="本篇目录">
-          <a href="#section-1">合并后的要点</a>
-          <a href="#section-2">各站补充</a>
-          <a href="#section-3">需要复核</a>
+        <nav class="jump-links guide-toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">本篇目录</h2>
+          <a href="#section-1">把每条资金路线画成四个位置</a>
+          <a href="#section-2">从当前的收款指示开始填表</a>
+          <a href="#section-3">换汇、入金和到账币种分别确认</a>
+          <a href="#section-4">分清「已发送」「已收款」和「券商已入账」</a>
+          <a href="#section-5">再按相反方向把提现画一遍</a>
+          <a href="#section-6">用三家的资料解决三个问题</a>
+          <a href="#section-7">同名与出款主体怎样在付款前问明白</a>
+          <a href="#section-8">中转扣费、退汇和错字分别怎么处理</a>
+          <a href="#section-9">给常用路线做一份复用模板</a>
           <a href="#references">来源与核对</a>
         </nav>
         <section id="section-1" aria-labelledby="heading-1">
-          <h2 id="heading-1">合并后的要点</h2>
-          <ol>
-            <li>用「出款账户 → 汇款渠道 → 收款机构 → 最终余额」画出路径。给每一段填上币种、发起人姓名、收款资料和所需附言。</li>
-            <li>比较给定金额能到账多少，再考虑汇款费、汇差、中转费、耗时、失败退款和票据。出金另外核对可提现渠道与费用。</li>
-            <li>发起前从券商或银行官方界面读取当前收款指示。到账后把回单和入账记录对上，有退款或延迟时凭编号查状态。</li>
-          </ol>
+          <h2 id="heading-1">把每条资金路线画成四个位置</h2>
+          <p>从「你的出款账户」开始，接上「发送网络或跨境服务」，再写「收款银行或机构」，最后写「资金最终记入的账户」。每段边上填币种、发起人名称、该段收费及已知时限。比如从香港美元银行账户汇到本人券商，银行会扣掉美元，款项先到券商指定的收款机构，随后才被分配到你的证券账户。</p>
+          <p>在这种结构里，金融机构统一收款账户的户名和你的券商账户名可能不同。核实收款指示里的 beneficiary、收款银行字段、附言或最终收款信息如何分别填写，也查清出款端是否要求本人同名账户。同名指哪两个账户，应直接向收款机构问具体含义。</p>
         </section>
         <section id="section-2" aria-labelledby="heading-2">
-          <h2 id="heading-2">各站补充</h2>
-          <p>投资导航用嘉信举例对照 Wise、iFAST、香港银行等渠道。Wise Invest 的券商目录可用于确认不同券商各自的准备步骤。Mason 把跨境收款、换汇和账户衔接中的操作经验放在全球账户专题。</p>
+          <h2 id="heading-2">从当前的收款指示开始填表</h2>
+          <p>先登录券商官方页面，打开你准备使用的币种及收款方式。将收款银行所在国、银行名称、银行代码、收款账号、收款户名、参考编号按顺序对照付款端输入项。不同网络用不同字段。例如本地转账可能询问本地银行代码，跨境电汇可能询问 SWIFT/BIC。按收款方与付款方的实际指引填写。</p>
+          <p>把容易填错的部分另抄成一张核对单。如果付款端界面没有相应字段，先联系双方确认可受理的填法。尤其涉及发送银行的户名显示、平台代付及券商分配资金的附言时，查到一份旧截图只能帮你理解字段用途。提交前使用最新的收款资料。</p>
         </section>
         <section id="section-3" aria-labelledby="heading-3">
-          <h2 id="heading-3">需要复核</h2>
-          <p>同名要求、第三方汇款限制和币种支持由收付款机构决定。准备比较某条路径时，先确认双方当前都支持，再计算费用。</p>
+          <h2 id="heading-3">换汇、入金和到账币种分别确认</h2>
+          <p>第三方文章可能用港币、美元或英镑演示不同的路径。你的成本可能发生在三处。首先，付款账户里的原币换成发送币种。其次，付款平台和中转金融机构收取发送或处理费。最后，收款端可能换汇，或者收费后才入证券账户。</p>
+          <p>例子统一成美元。你从等值 1,000 美元的资金出发，路径 A 由发送端扣 8 美元，中转端再扣 15 美元，实际到手 977 美元。路径 B 的汇率损耗等值 12 美元，再扣 4 美元，到手 984 美元。这里的数字仅用来演示计算。查真实路径时把汇率显示时间、费用承担方、最低收费与收款币种都填上，才知道刊出的手续费是不是总成本。</p>
+        </section>
+        <section id="section-4" aria-labelledby="heading-4">
+          <h2 id="heading-4">分清「已发送」「已收款」和「券商已入账」</h2>
+          <p>在规则许可而且费用可接受时，首次转账可以先用小金额验证。发出后保存回单、订单编号、扣款金额、时间和预计到账窗口。付款平台显示已发送，只证明它完成了自身的步骤。收款银行收到钱后，券商还可能要根据参考编号和账户资料分配入账。</p>
+          <p>如果过了预计窗口仍未显示余额，先看付款端有没有退回、补件或人工核对通知。已扣款时让发出方提供当前状态和可供收款方查询的交易参考。券商端则提供金额、币种、时间和参考字段，请对方查是否收到待分配款项。避免在第一笔状态未清楚时再次发送相同款项，后续更容易对账。</p>
+        </section>
+        <section id="section-5" aria-labelledby="heading-5">
+          <h2 id="heading-5">再按相反方向把提现画一遍</h2>
+          <p>持仓卖出后的现金、券商显示可取的现金和收款银行实际可用余额，是不同的节点。提现前查已交收资金、近期入金的提取限制、允许提到哪类账户、币种、手续费用和收款银行的来款规则。若入金途径会影响出金去向，单独记录有无原路要求或账户验证要求。</p>
+          <p>例如你从甲账户给券商入过款，之后打算提到本人乙账户。先核对券商是否需要验证新银行账户，是否存在新收款账户的等待期，以及乙能否接收相应币种。需要换汇时按全程到手金额比较。同名仍要满足机构对实体、账户类型与所在地的要求。</p>
+        </section>
+        <section id="section-6" aria-labelledby="heading-6">
+          <h2 id="heading-6">用三家的资料解决三个问题</h2>
+          <p>投资导航的嘉信实操给了多种原始路径供你看操作。Wise Invest 的券商目录适合换一家券商时重查接收方式。Mason 的跨境账户文章适合补看换汇工具、余额和账户之间的衔接。你可以为常用路径留一句「由谁发，按什么网络，把哪种钱发到哪，谁收多少费用」。把每次实际到手与这句话对照，路径是否可用会比单看文章结论更清楚。</p>
+        </section>
+        <section id="section-7" aria-labelledby="heading-7">
+          <h2 id="heading-7">同名与出款主体怎样在付款前问明白</h2>
+          <p>从银行卡持有人、线上服务账户持有人和最终出款报文显示的名称，分别问一次。比如汇款平台收了你的钱，然后使用其金融机构账户出款。券商看到的汇款人名称与平台如何传递最终付款人有关。核对「平台会以哪个名义发送」与「券商接受该方式还是要求本人银行账在报文上」。</p>
+          <p>如果两边客服回答用语不一，把金额、币种、渠道、实际付款行和是否本人账户写给双方。先以收款机构接受的最新指示为准，再换符合要求的出款方式。这样做可以把问题从笼统的「支不支持平台」缩小到你真正要用的一笔钱与一种报文。</p>
+        </section>
+        <section id="section-8" aria-labelledby="heading-8">
+          <h2 id="heading-8">中转扣费、退汇和错字分别怎么处理</h2>
+          <p>跨境电汇可能有发出行、中转行、收款行几方费用。付款端有时会提供费用分担选项，选择前先确认具体义务和到手额预估。某个币种或服务的固定费用，也要查它覆盖的费用范围。对账若少了钱，用记录金额和费用分担方式向发出方查实际路径，不要把每笔减少都归因于汇率。</p>
+          <p>如果提交后发现银行账号或参考编号写错，先看交易可否取消，若已发送则尽快联系发出方问查账、补发信息或退款方式。不同阶段机构能做的事不同。提供准确金额和编号，比反复描述「还没到账」更容易处理。留好原始支付和退回两份记录，观察是否有收费与原币、退款币种差别。</p>
+        </section>
+        <section id="section-9" aria-labelledby="heading-9">
+          <h2 id="heading-9">给常用路线做一份复用模板</h2>
+          <p>记录发起主体、收款主体、支持币种、遇到过的扣费、最新收款资料在哪看，以及异常时找哪两边。填表前把预填数据和券商当日指示逐字比对。第一次核验之后，每次变更银行、币种、券商实体或付款方式时，都重新做同名、费用和收款字段三项确认。</p>
         </section>
         <section class="reference-box" id="references" aria-labelledby="references-title">
           <h2 id="references-title">来源与核对</h2>
@@ -57,6 +91,8 @@
             <li><a href="https://invest-nav.com/tutorials/us-brokers/text/charles-schwab-deposit/" target="_blank" rel="noopener noreferrer">投资导航 · 嘉信入金方式 <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://www.wise-invest.org/perk/broker" target="_blank" rel="noopener noreferrer">Wise Invest · 券商及入金教程目录 <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://0xmason.com/resources/global-accounts" target="_blank" rel="noopener noreferrer">Mason · 全球账户与出入金 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://international.schwab.com/fund-your-account" target="_blank" rel="noopener noreferrer">官方核对 · 嘉信国际账户入金资料 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://wise.com/help/articles/2968916/sending-eur-to-countries-outside-of-europe" target="_blank" rel="noopener noreferrer">官方核对 · Wise 汇往欧洲以外地区的费用与跟踪示例 <span aria-hidden="true">↗</span></a></li>
           </ul>
         </section>
       </article>

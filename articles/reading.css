@@ -36,11 +36,13 @@
 .guide-header h1 { font-size: clamp(28px, 4.7vw, 43px); overflow-wrap: anywhere; }
 .guide-header p { color: var(--muted); font-size: 16px; margin: 12px 0 15px; }
 .guide .jump-links { border-block: 1px solid var(--line); padding-block: 10px; margin-bottom: 24px; }
+.guide-toc h2 { flex-basis: 100%; margin: 0 0 2px; font-size: 15px; color: var(--muted); }
 .guide .jump-links a { background: #eef4ed; color: #244e38; }
 .guide .jump-links a:hover { background: #dfecde; }
 .guide section + section { margin-top: 24px; }
 .guide section h2 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.025em; }
 .guide section p, .guide section ol { line-height: 1.8; margin: 0; padding-top: 0; }
+.guide section p + p, .guide section p + ol, .guide section ol + p { margin-top: 12px; }
 .guide section ol { padding-left: 1.5em; }
 .guide section ol li + li { margin-top: 6px; }
 .guide .reference-box { background: #f2f6ef; border-radius: 12px; padding: 14px 16px; color: #294d37; }

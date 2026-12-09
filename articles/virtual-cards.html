@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eaf1ec">
-  <meta name="description" content="把卡片目录的费用字段与实际支付测试结合起来。">
+  <meta name="description" content="从发卡资格和充值开始，完整比较换汇、订阅续费、失败扣款与退款。">
   <title>U 卡与订阅支付：先验用途，再算费用 · INVEST</title>
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="./reading.css">
@@ -27,35 +27,76 @@
       <article class="guide">
         <header class="guide-header">
           <h1>U 卡与订阅支付：先验用途，再算费用</h1>
-          <p>把卡片目录的费用字段与实际支付测试结合起来。</p>
+          <p>从发卡资格和充值开始，完整比较换汇、订阅续费、失败扣款与退款。</p>
         </header>
-        <nav class="jump-links" aria-label="本篇目录">
-          <a href="#section-1">合并后的要点</a>
-          <a href="#section-2">各站补充</a>
-          <a href="#section-3">需要复核</a>
+        <nav class="jump-links guide-toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">本篇目录</h2>
+          <a href="#section-1">先写你究竟需要支付什么</a>
+          <a href="#section-2">按资金经过的环节列费用</a>
+          <a href="#section-3">用模拟数字拆一次总成本</a>
+          <a href="#section-4">支付前把支持条件核对到商户这一层</a>
+          <a href="#section-5">失败、挂账和退款按状态处理</a>
+          <a href="#section-6">给每张候选卡留下同一种记录</a>
+          <a href="#section-7">怎么判断卡片规格是否对应你的费用表</a>
+          <a href="#section-8">授权账单和最终入账怎样对上</a>
+          <a href="#section-9">做出能反复套用的卡片比较表</a>
           <a href="#references">来源与核对</a>
         </nav>
         <section id="section-1" aria-labelledby="heading-1">
-          <h2 id="heading-1">合并后的要点</h2>
-          <ol>
-            <li>先写你打算付的商户、账单币种和扣款方式。一次性购买、自动续订、绑定手机钱包分别确认支持情况。</li>
-            <li>分开核对发卡资格、充值渠道、卡费、汇率、失败扣款和退款。把资金从充值到扣款、余额取回的成本一起算。</li>
-            <li>实测报告只证明作者的那一次使用经历。遇到支付失败，分别检查发卡方限制、商户策略、账单信息和账户所在地区。</li>
-          </ol>
+          <h2 id="heading-1">先写你究竟需要支付什么</h2>
+          <p>U 卡常被用来泛指可以把加密资产或其兑换余额用于卡消费的产品。不同产品的扣款结构、发卡实体和币种未必一样。你的一句话需求可以写成「每月用欧元给一个订阅续费」「旅行时做小额外币付款」或「绑定手机钱包进行日常消费」。三种场景会用到不同的资格和功能。</p>
+          <p>把商户所在地区、账单币种、扣款频率、是否需要自动续订、是否要支持手机钱包写下来。再看对应卡片当前支持的居住地区、身份验证条件、虚拟与实体形态。能够看到某个申请入口后，仍要确认自己的账户实际可提供的版本。</p>
         </section>
         <section id="section-2" aria-labelledby="heading-2">
-          <h2 id="heading-2">各站补充</h2>
-          <p>Wise Invest 用卡片资料库列出多张卡的申请、费用与功能，适合筛出候选。Mason 更侧重真开卡、绑卡和付账单的体验，适合补看扣款前后会遇到的步骤。</p>
+          <h2 id="heading-2">按资金经过的环节列费用</h2>
+          <ol>
+            <li>开户和开卡。核对是否有开卡费、首次充值要求、卡片月费、年费或维护费。</li>
+            <li>钱如何进卡。记录支持的充值渠道、兑换成哪个币种、充值费和起始最低金额。</li>
+            <li>商户如何扣款。看扣款币种、汇率口径、是否收非本币费用或转换费，以及是否有单笔和累计限额。</li>
+            <li>取消后如何退款。查退款进入卡余额还是其他账户、退款收费、原付款币种是否会重新兑换，以及可否提取剩余余额。</li>
+          </ol>
+          <p>Wise Invest 把多种卡片的这些字段放在资料库里，适合横向抄出候选。Mason 的实测更适合看从绑定、验证到扣款出现在哪个页面。官方费用表要精确到自己能用的卡种。以 Gate 的公开资料为例，它单列不同名称的卡片资费，具体数字适用于对应版本。</p>
         </section>
         <section id="section-3" aria-labelledby="heading-3">
-          <h2 id="heading-3">需要复核</h2>
-          <p>收费、退款去向、定期扣款以及服务地区按发卡方和商户当前说明为准。读福利信息时把基础费率和限时活动分别记录。</p>
+          <h2 id="heading-3">用模拟数字拆一次总成本</h2>
+          <p>设某订阅账单为 20 欧元，你充值进去的钱先换成以美元计价的卡余额。若真实路径需要两次换汇，前一次产生充值汇差，后一次产生扣款时的外币费用。假定同一基础应付成本折合 22 美元，方案甲的充值与扣款附加费用共 1.10 美元，合计 23.10 美元。方案乙多了 3 美元首次开卡成本，每笔附加费只有 0.30 美元。</p>
+          <p>若只买一个月，按首次成本看甲花费较低。若续订十二次，甲全年额外费用为 13.20 美元，乙为 6.60 美元。示例不使用任何平台的实际价目，只展示算法。充值金额、有效期和余额可退出条件也可能改变你自己的结果。</p>
+        </section>
+        <section id="section-4" aria-labelledby="heading-4">
+          <h2 id="heading-4">支付前把支持条件核对到商户这一层</h2>
+          <p>卡能在一个网站付款，另一个网站仍可能有不同的卡种、发行地区或地址核验要求。账户、账单地址和身份资料按照真实情况填写，平台有地区或产品限制时看官方可用的付款方式。把一次性交易与定期扣款分别核实。部分商户会先做小额预授权，再确认或者释放。</p>
+          <p>订阅前查扣款日、续订币种以及更换支付方式的入口。想试是否可长期使用，先查商户与发卡机构的风险控制及退款条款，再决定要不要通过获支持方式做小额合法测试。把试用扣款和真正的续订扣款记成两种事件，后续容易判断问题发生在哪一步。</p>
+        </section>
+        <section id="section-5" aria-labelledby="heading-5">
+          <h2 id="heading-5">失败、挂账和退款按状态处理</h2>
+          <p>如果商户显示拒付，打开卡片账单查看记录。完全没有授权时，确认商户、卡片或支付网络是否接受对方。已有授权但商户说未成功时，留意它是否是一笔预授权和预计释放日期。商户已完成扣款但服务没开通时，保留订单号和扣款记录，先请商户核对。</p>
+          <p>退款时记录原订单号、原账单币种、退款发起日和卡端到账日。退款返还到哪里、是否按原金额入账、是否扣手续费和受汇率影响，由各自条款决定。若卡片关闭前还有预授权、待退金额或余额，先在发卡机构渠道核对处置办法。</p>
+        </section>
+        <section id="section-6" aria-labelledby="heading-6">
+          <h2 id="heading-6">给每张候选卡留下同一种记录</h2>
+          <p>记录可以写成「用例与币种｜当前能申请的卡种｜充值和扣款费用｜自动续订支持｜预授权和退款｜余额怎么取回｜官方资费的日期」。用同样七项比卡时，第三方文章对某张卡的开通成功、回馈或支付体验就有了具体位置。限时回馈单列一栏，日常费用根据你预计的消费频率单独计算。</p>
+        </section>
+        <section id="section-7" aria-labelledby="heading-7">
+          <h2 id="heading-7">怎么判断卡片规格是否对应你的费用表</h2>
+          <p>先看实际提供给你的卡片名称、发行地区、结算币种、虚拟或实体形态。即使都被叫作某品牌 Card，也可能存在不同等级或发卡方案。打开申请页看到卡的名称后，再到官网按同名产品查细则。支付场景里容易忽略的字段有每期限额、每次费率、最低单笔收费和关闭账户后余额处理办法。</p>
+          <p>拿 Gate Card 作资料阅读练习。先从官方产品页看卡产品，再从与自己实际卡种相符的资费页逐条找充值与兑换数据。从 Wise Invest 抄候选字段时，把链接、核对日期和对应版本都写在同一行。这样某篇测评举的是旧卡、币种不同或限时福利时，你仍能看出比较差在哪。</p>
+        </section>
+        <section id="section-8" aria-labelledby="heading-8">
+          <h2 id="heading-8">授权账单和最终入账怎样对上</h2>
+          <p>例如某商户显示你已支付 20 欧元，而卡账单一度同时出现一条待处理记录和一条已记账记录。先看它们的时间、状态、商户名称与参考号。待处理可能是授权保留，最终记账是清算后的扣款。是否重复扣费，应等账单状态清楚或向发卡机构查同一订单的授权和清算记录。</p>
+          <p>如果商户让你更新付款方式，区分是拒付后没有续订成功，还是已扣款但该服务尚未开通。遇到商户或平台要求提供证明，提交必要的订单编号与扣款凭证即可，再利用官方渠道核实。不能确定自己是否会再次订阅时，先从商户订阅页面核对续费状态，记录下一次扣款日与可变更方式。</p>
+        </section>
+        <section id="section-9" aria-labelledby="heading-9">
+          <h2 id="heading-9">做出能反复套用的卡片比较表</h2>
+          <p>一个实用的填写顺序是「我是谁和地区｜商户币种｜一次还是周期扣款｜资金从哪来｜总预计费用｜失败如何查｜退款何时到账｜余额如何取回」。把商户是否接受这一栏放在成本前面。某卡便宜、回馈多的结论，只有在它满足你的实际用例、账户支持与卡成本条件时才可用于选择。</p>
         </section>
         <section class="reference-box" id="references" aria-labelledby="references-title">
           <h2 id="references-title">来源与核对</h2>
           <ul>
             <li><a href="https://www.wise-invest.org/card" target="_blank" rel="noopener noreferrer">Wise Invest · U 卡资料库与费率对照 <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://0xmason.com/resources/u-cards" target="_blank" rel="noopener noreferrer">Mason · U 卡及订阅支付实测 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gate.com/card" target="_blank" rel="noopener noreferrer">官方核对 · Gate Card 产品说明 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gate.com/help/gatecard/gc/51548/gate-card-signature-card-fees-limits" target="_blank" rel="noopener noreferrer">官方核对 · Gate Card Signature 费用与限额示例 <span aria-hidden="true">↗</span></a></li>
           </ul>
         </section>
       </article>
