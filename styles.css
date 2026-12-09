@@ -186,3 +186,39 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+.hero-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #d7efa9;
+  color: #173829;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.hero-read:hover { background: #e4f6c4; }
+.hero-copy:has(.hero-read) > p { margin-bottom: 16px; }
+.card-guide-link {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  margin-top: 9px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #eaf3e9;
+  color: #234e37;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.card-guide-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 430px) {
+  .topbar-inner { height: auto; min-height: 55px; gap: 9px; }
+  .top-links { justify-content: flex-end; flex-wrap: wrap; column-gap: 9px; row-gap: 0; }
+}

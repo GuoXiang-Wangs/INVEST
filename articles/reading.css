@@ -1,0 +1,58 @@
+.reading-frame { max-width: 1030px; }
+.top-links [aria-current] { color: #214f38; text-decoration: underline; text-underline-offset: 5px; }
+.reading-hero {
+  margin: 30px 0 34px;
+  padding: clamp(24px, 5vw, 46px);
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 86% 22%, #32583e 0%, #173829 73%);
+  color: #f3faed;
+}
+.reading-hero h1, .guide-header h1 { margin: 0; line-height: 1.2; letter-spacing: -.05em; }
+.reading-hero h1 { font-size: clamp(37px, 7vw, 61px); }
+.reading-hero h1 span { color: var(--accent); margin-left: .1em; }
+.reading-hero p { color: #d1e2d3; margin: 11px 0; font-size: 16px; }
+.reading-meta { display: flex; flex-wrap: wrap; gap: 12px; color: #bdd2c1; font-size: 13px; }
+.jump-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.jump-links a { display: inline-block; padding: 4px 10px; border-radius: 7px; font-size: 13px; font-weight: 650; text-decoration: none; }
+.reading-hero .jump-links { margin-top: 20px; }
+.reading-hero .jump-links a { border: 1px solid #6d9477; color: #eaf5e9; }
+.reading-hero .jump-links a:hover { background: #42684d; }
+
+.guide-group { margin: 26px 0; }
+.guide-group h2 { margin: 0 0 10px; font-size: 23px; letter-spacing: -.03em; }
+.guide-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.guide-card { position: relative; border: 1px solid var(--line); background: white; border-radius: 12px; padding: 13px 15px; }
+.guide-card:hover, .guide-card:focus-within { border-color: #9ab7a2; }
+.guide-card h3 { margin: 0 18px 4px 0; font-size: 16px; }
+.guide-card h3 a { text-decoration: none; }
+.guide-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.guide-card h3 span { position: absolute; top: 14px; right: 12px; color: #35664a; }
+.guide-card p { margin: 0; font-size: 14px; color: var(--muted); }
+
+.guide-wrap { max-width: 770px; margin: 27px auto 42px; }
+.crumb { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+.crumb a, .guide-related a { text-decoration: underline; text-underline-offset: 3px; }
+.guide { background: white; border: 1px solid var(--line); border-radius: 20px; padding: clamp(18px, 5vw, 40px); }
+.guide-header h1 { font-size: clamp(28px, 4.7vw, 43px); overflow-wrap: anywhere; }
+.guide-header p { color: var(--muted); font-size: 16px; margin: 12px 0 15px; }
+.guide .jump-links { border-block: 1px solid var(--line); padding-block: 10px; margin-bottom: 24px; }
+.guide .jump-links a { background: #eef4ed; color: #244e38; }
+.guide .jump-links a:hover { background: #dfecde; }
+.guide section + section { margin-top: 24px; }
+.guide section h2 { margin: 0 0 8px; font-size: 21px; letter-spacing: -.025em; }
+.guide section p, .guide section ol { line-height: 1.8; margin: 0; padding-top: 0; }
+.guide section ol { padding-left: 1.5em; }
+.guide section ol li + li { margin-top: 6px; }
+.guide .reference-box { background: #f2f6ef; border-radius: 12px; padding: 14px 16px; color: #294d37; }
+.reference-box ul, .guide-related ul { margin: 0; padding-left: 1.25em; }
+.reference-box li { font-size: 14px; padding-block: 4px; }
+.reference-box a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.guide-related { padding: 16px 3px; font-size: 14px; color: #315940; }
+.guide-related h2 { font-size: 17px; margin: 0 0 5px; }
+.guide-related > a { display: inline-block; margin-top: 11px; }
+
+@media (max-width: 590px) {
+  .reading-hero { margin-block: 18px 22px; }
+  .guide-cards { grid-template-columns: 1fr; }
+  .guide-wrap { margin-top: 18px; }
+}
