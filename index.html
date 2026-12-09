@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf1ec">
+  <meta name="description" content="在同一处查找投资教程、券商与银行开户攻略、市场投研及工具。">
+  <title>INVEST · 投资资料库</title>
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAOklEQVR4nGNQ9LegKWIYtWDUglELBrkFJ9/PgqBRC+hkAaZxI9wCYowbtWDUggG2gFpo1IJRC4aABQDBwDrwoDEpYQAAAABJRU5ErkJggg==">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a href="#catalog" class="skip">跳到资料目录</a>
+  <header class="topbar" id="top">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#top" aria-label="INVEST 首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>INVEST<span class="brand-point" aria-hidden="true">.</span></a>
+      <nav class="top-links" aria-label="主导航">
+        <a href="#catalog">资料目录</a>
+        <a href="#sources">站点索引</a>
+        <a href="https://github.com/GuoXiang-Wangs/INVEST" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">投资资料库<span aria-hidden="true">.</span></h1>
+        <p>查开户攻略，读投资教程，找投研工具。</p>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>来源网站</span></div>
+          <div><strong>57</strong><span>资料入口</span></div>
+          <div><time datetime="2026-12-09">2026.12.09</time><span>目录核对</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-grid"></div>
+        <div class="art-ring outer"></div>
+        <div class="art-ring mid"></div>
+        <div class="art-ring inner"></div>
+        <div class="art-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="art-line"></div>
+        <div class="art-dot one"></div>
+        <div class="art-dot two"></div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <aside class="topics" id="topic-filter" hidden>
+        <h2>按主题浏览</h2>
+        <nav class="topic-list" aria-label="按主题筛选">
+<button type="button" class="topic" data-topic="all" aria-pressed="true"><span class="topic-icon" aria-hidden="true">⌘</span><span>全部资料</span><span class="topic-count">57</span></button>
+<button type="button" class="topic" data-topic="broker" aria-pressed="false"><span class="topic-icon" aria-hidden="true">▤</span><span>券商开户</span><span class="topic-count">8</span></button>
+<button type="button" class="topic" data-topic="funding" aria-pressed="false"><span class="topic-icon" aria-hidden="true">↔</span><span>银行与资金</span><span class="topic-count">14</span></button>
+<button type="button" class="topic" data-topic="learning" aria-pressed="false"><span class="topic-icon" aria-hidden="true">▱</span><span>投资教程</span><span class="topic-count">4</span></button>
+<button type="button" class="topic" data-topic="research" aria-pressed="false"><span class="topic-icon" aria-hidden="true">⌁</span><span>市场投研</span><span class="topic-count">9</span></button>
+<button type="button" class="topic" data-topic="tools" aria-pressed="false"><span class="topic-icon" aria-hidden="true">⊞</span><span>研究工具</span><span class="topic-count">10</span></button>
+<button type="button" class="topic" data-topic="crypto" aria-pressed="false"><span class="topic-icon" aria-hidden="true">◇</span><span>加密与打新</span><span class="topic-count">2</span></button>
+<button type="button" class="topic" data-topic="payment" aria-pressed="false"><span class="topic-icon" aria-hidden="true">▣</span><span>支付与通信</span><span class="topic-count">10</span></button>
+        </nav>
+      </aside>
+
+      <div class="catalog-main">
+        <div class="section-title">
+          <h2 id="catalog-title">资料目录</h2>
+          <p id="result-count" role="status" aria-live="polite">57 条资料</p>
+        </div>
+        <div class="filters" id="filters" hidden>
+          <label class="search"><span class="magnifier" aria-hidden="true"></span><span class="visually-hidden">搜索资料</span><input id="query" type="search" placeholder="搜索 嘉信、Wise、产业链……" autocomplete="off"></label>
+          <label class="source-select"><span class="visually-hidden">按来源筛选</span><select id="source-filter">
+            <option value="all">全部来源</option>
+<option value="nico">投资导航 · Nico</option>
+<option value="wise">Wise Invest</option>
+<option value="science">投资科学</option>
+<option value="stocks">挖掘机 · MASTERSGO</option>
+<option value="mason">Mason</option>
+<option value="gann">观时 · GannScan</option>
+          </select></label>
+        </div>
+        <div class="card-list" id="card-list">
+          <article class="card" data-category="broker" data-source="wise" data-keywords="证券账户 港股 美股 IBKR">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/broker" target="_blank" rel="noopener noreferrer">港美股券商目录<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>浏览券商及开户教程。适合按申请材料、账户类型和入金渠道收集候选。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="nico" data-keywords="港卡 汇丰 恒生 众安">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/hk-banks/text/" target="_blank" rel="noopener noreferrer">香港与境外银行教程<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>香港银行相关的准备材料、账户使用与日常操作。</p>
+          </article>
+          <article class="card" data-category="learning" data-source="nico" data-keywords="指数基金 选股 入门">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">投资教程</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/text/us-stocks/" target="_blank" rel="noopener noreferrer">美股投资教程库<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从美股与 ETF 入门，延伸到个股研究、券商与香港银行。</p>
+          </article>
+          <article class="card" data-category="research" data-source="stocks" data-keywords="HBM 存储 CPO 光互联 液冷 机器人 A股映射 先进封装 资本开支 热点">
+            <div class="card-meta"><span class="source-label stocks"><span aria-hidden="true"></span>挖掘机 · MASTERSGO</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://stocks.mastersgo.cc/" target="_blank" rel="noopener noreferrer">AI 产业链股票池<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>按市场、环节与主题浏览美股和 A 股研究线索。打开后可切换图谱、特征矩阵、股票列表和政策压力。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="选股 股票池">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/screener" target="_blank" rel="noopener noreferrer">股票筛选器<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>在原站按筛选条件缩小股票范围，再逐只查阅。</p>
+          </article>
+          <article class="card" data-category="crypto" data-source="wise" data-keywords="Binance 注册 返佣 手续费">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">加密与打新</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/crypto" target="_blank" rel="noopener noreferrer">交易所入门与合作福利<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>集中查看币安、Bitget、OKX 的注册介绍和活动条件。原站含推广入口。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="wise" data-keywords="订阅 开卡 虚拟卡">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://www.wise-invest.org/card" target="_blank" rel="noopener noreferrer">虚拟 U 卡对照<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从卡片资料库比较开卡条件、支付场景与费用字段。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="nico" data-keywords="Charles Schwab 嘉信理财">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/us-brokers/text/charles-schwab-account/" target="_blank" rel="noopener noreferrer">嘉信证券开户攻略<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从申请材料到填写流程的一份开户教程。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="mason" data-keywords="IBKR 盈透 Schwab">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://0xmason.com/resources/brokers" target="_blank" rel="noopener noreferrer">港美股券商实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>集中看嘉信、盈透等券商的开户经验、入金路径和成本对比。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="wise" data-keywords="Charles Schwab 嘉信理财">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/cross-border/schwab-international-account" target="_blank" rel="noopener noreferrer">嘉信国际账户指南<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>与另一份嘉信教程对照，主要看申请材料、税务资料和审核环节。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="wise" data-keywords="美股 转户">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/cross-border/bbae-account" target="_blank" rel="noopener noreferrer">BBAE 开户与转仓<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>收录账户申请、资金转入和证券转仓的操作说明。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="wise" data-keywords="稳定币 券商">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/cross-border/bit-stock-account" target="_blank" rel="noopener noreferrer">BIT 美股账户说明<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>了解原站介绍的账户结构、身份认证和不同入金路径。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="nico" data-keywords="盈透 嘉信 margin cash">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/us-brokers/text/margin-vs-cash-account/" target="_blank" rel="noopener noreferrer">现金账户与保证金账户<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>开户时用来区分两种账户，重点看资金交收、融资利息和强平条款。</p>
+          </article>
+          <article class="card" data-category="broker" data-source="nico" data-keywords="ACATS DTC FOP SI 富途 老虎">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">券商开户</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/us-brokers/text/us-hk-broker-stock-transfer-acats-guide/" target="_blank" rel="noopener noreferrer">港美股证券转仓<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看不同券商之间转移持仓时涉及的流程、费用与缩写。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="wise" data-keywords="港卡 汇丰 HSBC 众安 ZA Bank">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/bank#hong-kong-bank" target="_blank" rel="noopener noreferrer">香港银行卡目录<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>集中浏览香港银行账户入口，按用途和申请方式筛选。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="港卡 英国银行 澳门">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/banks" target="_blank" rel="noopener noreferrer">海外银行开户实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>香港、澳门和英国银行的实测笔记与常见申请问题。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="nico" data-keywords="ZA Bank 港卡">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/hk-banks/text/za-bank-account-opening/" target="_blank" rel="noopener noreferrer">众安银行开户教程<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>先了解作者整理的众安银行开户步骤和准备材料。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="wise" data-keywords="换汇 跨境汇款 英国">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/bank#overseas-bank" target="_blank" rel="noopener noreferrer">海外账户与汇款目录<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从 Wise、iFAST 等入口了解跨境收付款和账户用途。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="wise" data-keywords="远程 预约 开户">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/bank#witness-account" target="_blank" rel="noopener noreferrer">银行见证开户<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>收集见证开户相关的机构、预约方式和准备材料。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="Wise iFAST 汇款">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/global-accounts" target="_blank" rel="noopener noreferrer">全球账户与出入金<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>集中查看多币种账户、跨境转账与资金路径的实测记录。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="多币种 全球账户 汇款">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/global-accounts/wise" target="_blank" rel="noopener noreferrer">Wise 注册与激活实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>作者记录的身份验证、账户激活及常见卡点。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="英国银行 全球账户">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/global-accounts/ifast" target="_blank" rel="noopener noreferrer">iFAST Global Bank 开户实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>了解作者记录的申请材料、地址证明与激活流程。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="英国银行 英国手机号">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/banks/monzo" target="_blank" rel="noopener noreferrer">Monzo 开户与收卡<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看作者记录的申请、地址材料、收卡和激活流程。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="英国银行 小马 地址证明">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/banks/lloyds" target="_blank" rel="noopener noreferrer">Lloyds 申请与账单<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>了解 Classic 账户申请、收信激活与账单导出。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="nico" data-keywords="跨境汇款 Wise iFAST 港卡">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/text/money-transfer/" target="_blank" rel="noopener noreferrer">跨境资金与账户教程<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从资金流转、出入金到海外号码的专题索引。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="nico" data-keywords="Wise iFAST 汇丰 Bitget Schwab">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/us-brokers/text/charles-schwab-deposit/" target="_blank" rel="noopener noreferrer">嘉信理财入金方式<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查阅原站记录的几种嘉信入金路径，方便逐项核对支持与费用。</p>
+          </article>
+          <article class="card" data-category="funding" data-source="mason" data-keywords="税务申报 境外账户">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">银行与资金</span></div>
+            <h3><a href="https://0xmason.com/resources/tax-docs" target="_blank" rel="noopener noreferrer">税务与海外资料<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>集中看境外所得、CRS 和地址证明相关的资料文章。</p>
+          </article>
+          <article class="card" data-category="learning" data-source="nico" data-keywords="资产配置 养老 定投">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">投资教程</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/text/wealth/" target="_blank" rel="noopener noreferrer">财富认知与投资书单<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>长期投资、资产配置与投资阅读材料的索引。</p>
+          </article>
+          <article class="card" data-category="learning" data-source="nico" data-keywords="AI 实操 效率 投资">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">投资教程</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/text/ai/" target="_blank" rel="noopener noreferrer">AI 与效率教程<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看 AI 工具的使用教程和作者观点。</p>
+          </article>
+          <article class="card" data-category="learning" data-source="nico" data-keywords="BTC 比特币 Web3">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">投资教程</span></div>
+            <h3><a href="https://invest-nav.com/tutorials/text/crypto/" target="_blank" rel="noopener noreferrer">加密货币入门<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>把区块链基础、交易所、钱包与资产管理按专题串起来。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="AI投研 每日分析 市场复盘">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/ai" target="_blank" rel="noopener noreferrer">AI 市场日报<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从原站按交易日查看盘前、午盘及盘后分析。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="股票投研 美股 个股 估值">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/ai/stock-research" target="_blank" rel="noopener noreferrer">AI 个股研究<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>入口集中在公司分析、估值和后续跟踪。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="产业链 行业研究">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/ai/industry" target="_blank" rel="noopener noreferrer">产业分析<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>沿行业趋势和产业链找研究主题，适合与产业链股票池搭配使用。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="宏观 财报 美联储">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/ai/events" target="_blank" rel="noopener noreferrer">重磅事件<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查阅议息会议、政策和财报等事件相关分析。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="AI问答 分析 个股">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/ai/research-assistant" target="_blank" rel="noopener noreferrer">投研助手<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>在原站以提问方式开展研究，查看回答及后续对话。</p>
+          </article>
+          <article class="card" data-category="research" data-source="science" data-keywords="报告 研究文章 行业">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://touzikexue.com/research" target="_blank" rel="noopener noreferrer">深度研究<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>投资科学的研究栏目入口，可作为专题阅读索引。</p>
+          </article>
+          <article class="card" data-category="research" data-source="nico" data-keywords="新闻 动态 市场">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://invest-nav.com/hot/" target="_blank" rel="noopener noreferrer">热点追踪<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>美股、加密、宏观与 AI 热点的原站入口。</p>
+          </article>
+          <article class="card" data-category="research" data-source="nico" data-keywords="专题 投研 社群">
+            <div class="card-meta"><span class="source-label nico"><span aria-hidden="true"></span>投资导航 · Nico</span><span class="card-category">市场投研</span></div>
+            <h3><a href="https://invest-nav.com/alpha/" target="_blank" rel="noopener noreferrer">前沿 Alpha<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看 Nico 的深度投研栏目与社群服务说明。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="历史测试 量化">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/strategy-backtest" target="_blank" rel="noopener noreferrer">策略回测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>打开原站测试历史策略表现。策略说明可在同站策略栏目查阅。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="量化 交易规则">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/strategies" target="_blank" rel="noopener noreferrer">策略与指标<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>先查看策略目录，再到指标栏目补充理解。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="因子 技术指标 量化">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/indicators" target="_blank" rel="noopener noreferrer">量化指标<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查阅原站指标栏目。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="热力图 板块轮动">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/sector-heatmap" target="_blank" rel="noopener noreferrer">板块热度<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从板块视角观察市场表现及热点分布。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="市场观察 每日行情">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/daily-watch" target="_blank" rel="noopener noreferrer">每日看盘<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>访问原站的每日看盘界面。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="science" data-keywords="watchlist 股票跟踪">
+            <div class="card-meta"><span class="source-label science"><span aria-hidden="true"></span>投资科学</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://touzikexue.com/watchlist" target="_blank" rel="noopener noreferrer">自选股<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>进入原站自选列表，跟踪自己的观察标的。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="gann" data-keywords="财报 日历 BTC 江恩窗口">
+            <div class="card-meta"><span class="source-label gann"><span aria-hidden="true"></span>观时 · GannScan</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://gannscan.com/" target="_blank" rel="noopener noreferrer">观时研究日历<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>在同一日历里叠加宏观日程、A／港／美股财报和加密市场等图层。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="gann" data-keywords="经济周期 利率 流动性 BTC">
+            <div class="card-meta"><span class="source-label gann"><span aria-hidden="true"></span>观时 · GannScan</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://gannscan.com/" target="_blank" rel="noopener noreferrer">宏观周期与行情图表<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>进站后点「宏观周期」或「图表」，查看宏观环境面板和市场图表。</p>
+          </article>
+          <article class="card" data-category="tools" data-source="gann" data-keywords="事件提醒 江恩周期 自选">
+            <div class="card-meta"><span class="source-label gann"><span aria-hidden="true"></span>观时 · GannScan</span><span class="card-category">研究工具</span></div>
+            <h3><a href="https://gannscan.com/" target="_blank" rel="noopener noreferrer">预测市场与自选提醒<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>进站后从侧栏切换对应面板。自选提醒还提供标的、事件和备注入口。</p>
+          </article>
+          <article class="card" data-category="crypto" data-source="wise" data-keywords="IPO 新股 A股 港股">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">加密与打新</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/ipo" target="_blank" rel="noopener noreferrer">港美股、A 股与链上打新<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>把三个市场的申购路径并排浏览，先弄清资格、资金安排和产品类型。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="wise" data-keywords="U卡 订阅 支付">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/crypto/gate-card" target="_blank" rel="noopener noreferrer">Gate Card 申请指南<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看原站整理的申请过程、准备工作和使用费用。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="wise" data-keywords="U卡 虚拟卡">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/crypto/bitget-wallet-card" target="_blank" rel="noopener noreferrer">Bitget Wallet Card 指南<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从钱包准备、认证到支付绑定的原站教程。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="wise" data-keywords="U卡 虚拟卡 支付">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://www.wise-invest.org/articles/crypto/safepal-fiat24-card" target="_blank" rel="noopener noreferrer">SafePal 与 Fiat24 卡片<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>了解卡片申请、认证和充值流程。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="mason" data-keywords="虚拟卡 ChatGPT Claude">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://0xmason.com/resources/u-cards" target="_blank" rel="noopener noreferrer">U 卡与订阅支付实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>从作者的开卡和付款记录了解虚拟卡及订阅支付场景。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="mason" data-keywords="电话卡 手机卡 短信">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://0xmason.com/resources/esim" target="_blank" rel="noopener noreferrer">eSIM 开通与保号<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>按地区浏览手机号码开通、设备写卡和保号实测。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="mason" data-keywords="eSIM 港卡 香港手机号">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://0xmason.com/resources/esim/hk-sim" target="_blank" rel="noopener noreferrer">香港手机卡横评<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>对照 CSL、3HK DIY 与 Clubsim 的漫游、续期和保号方式。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="mason" data-keywords="英国 eSIM 短信 保号">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://0xmason.com/resources/esim/lebara" target="_blank" rel="noopener noreferrer">Lebara 英国手机号<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>作者的激活、续费管理和保号记录。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="wise" data-keywords="通信 出海 Xesim BeeSIM">
+            <div class="card-meta"><span class="source-label wise"><span aria-hidden="true"></span>Wise Invest</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://www.wise-invest.org/perk/global-access" target="_blank" rel="noopener noreferrer">境外手机卡与 eSIM 工具<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查阅境外号码、长期保号以及设备读卡工具。</p>
+          </article>
+          <article class="card" data-category="payment" data-source="mason" data-keywords="ChatGPT Claude 大模型 AI订阅">
+            <div class="card-meta"><span class="source-label mason"><span aria-hidden="true"></span>Mason</span><span class="card-category">支付与通信</span></div>
+            <h3><a href="https://0xmason.com/resources/ai-reviews" target="_blank" rel="noopener noreferrer">AI 工具实测<span class="launch" aria-hidden="true">↗</span></a></h3>
+            <p>查看作者的大模型对照测试与订阅相关文章。</p>
+          </article>
+        </div>
+        <div class="empty" id="empty" hidden><h3>没有找到匹配的资料</h3><p>可以换个关键词，或清除当前筛选。</p><button id="reset" type="button">清除筛选</button></div>
+      </div>
+    </section>
+
+    <section class="sources" id="sources" aria-labelledby="sources-title">
+      <div class="section-title"><h2 id="sources-title">站点索引</h2></div>
+      <div class="source-list">
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon nico" aria-hidden="true">N</span><h3>投资导航 · Nico</h3></div>
+            <p>从美股、ETF 和加密入门出发，覆盖香港银行、券商和跨境资金操作。适合按专题系统阅读。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="nico" hidden>浏览 13 条资料</button><a href="https://invest-nav.com/about/" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon wise" aria-hidden="true">W</span><h3>Wise Invest</h3></div>
+            <p>把券商、银行、交易所、U 卡与打新按业务集中。适合横向找账户选项，部分页面包含合作福利。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="wise" hidden>浏览 14 条资料</button><a href="https://www.wise-invest.org/perk" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon science" aria-hidden="true">科</span><h3>投资科学</h3></div>
+            <p>把市场日报、个股及行业研究和量化工具放在一起。适合日常跟踪与策略研究。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="science" hidden>浏览 13 条资料</button><a href="https://touzikexue.com/ai" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon stocks" aria-hidden="true">M</span><h3>挖掘机 · MASTERSGO</h3></div>
+            <p>从产业链关系找美股和 A 股线索，按主题、上下游和研究状态浏览。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="stocks" hidden>浏览 1 条资料</button><a href="https://stocks.mastersgo.cc/" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon mason" aria-hidden="true">0x</span><h3>Mason</h3></div>
+            <p>开户、全球账户、U 卡和 eSIM 的个人实测。适合补看步骤和使用细节，部分页面包含推广。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="mason" hidden>浏览 13 条资料</button><a href="https://0xmason.com/" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="source-profile">
+            <div class="source-profile-header"><span class="source-icon gann" aria-hidden="true">G</span><h3>观时 · GannScan</h3></div>
+            <p>以日历串联宏观事件、财报和市场观察，还提供周期、行情及自选提醒面板。</p>
+            <div class="source-profile-actions"><button type="button" data-show-source="gann" hidden>浏览 3 条资料</button><a href="https://gannscan.com/" target="_blank" rel="noopener noreferrer">访问原站 <span aria-hidden="true">↗</span></a></div>
+          </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>本站整理公开目录与阅读摘要。开户资格、费率、入金规则和活动条件以服务机构官网为准。</p>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
